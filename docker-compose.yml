@@ -1,0 +1,51 @@
+services:
+
+  # ── Backend FastAPI ────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: listas-backend
+    env_file:
+      - .env
+    environment:
+      UPLOAD_DIR: /data/uploads
+      OUTPUT_DIR: /data/output
+    volumes:
+      - ./data:/data
+      - ./backend:/app          # hot-reload en desarrollo
+    ports:
+      - "8000:8000"
+    networks:
+      - listas-net
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # permite llegar al Ollama del host
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ── Frontend Streamlit ─────────────────────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: listas-frontend
+    environment:
+      API_URL: http://backend:8000
+      REQUEST_TIMEOUT: "600"
+    volumes:
+      - ./frontend:/app         # hot-reload en desarrollo
+    ports:
+      - "8501:8501"
+    networks:
+      - listas-net
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+networks:
+  listas-net:
+    driver: bridge

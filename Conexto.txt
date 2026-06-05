@@ -1,0 +1,1056 @@
+me salio un tema, le voy a pasar el texto de una conversación: 1:02
+Inicié grabación. Si te aparece ya tienes
+0:13
+ahí. Bueno,
+0:17
+entonces, ¿cómo cómo inicia nuestro proceso? Nosotros por medio de esta
+0:21
+plataforma, ya sea FFI o Flop que manejamos en este momento, recibimos las
+0:28
+solicitudes de nuestros clientes, ¿cierto? Entonces, por acá como prueba
+0:33
+vamos a recibir una solicitud de vinculación, ¿cierto?
+0:38
+Entonces, esto nos entra como una tarjeta.
+0:43
+Nosotros aquí vamos a analizar entonces que es una vinculación, que es un
+0:47
+proveedor. Ta ta ta. Por acá van a estar los archivos y esos son los archivos que
+0:53
+yo voy a descargar para
+0:58
+revisarlo, ¿cierto? Y gestionarlos. Esos archivos se los comparte el proveedor.
+1:02
+Sí, esos archivos no los comparte el proveedor
+1:07
+cuando o sea ese ese peline para que o le o le
+1:12
+pas que Ah, sí, mejor
+1:16
+porque yo hablo muy formato te los mandan PDF o cualquiera. Mira que nos
+1:21
+pueden mandar Excel, PDFs, a veces hasta Word, o sea,
+1:28
+PDF y Word. Ajá.
+1:35
+Ya hablo muy suavecito. Vor independiente
+1:44
+porque es solo para como el micro. ¿Quiénes quiénes hacen ese esa petición
+1:49
+de solicitud? proveedores y algún otro tipo de de rol.
+1:53
+Solo nuestros clientes. Ah, solo esos clientes. A los que
+1:56
+ustedes le prestan el servicio. Exacto.
+2:05
+Mira que nuestros clientes vinculan sus clientes y proveedores. Eso es lo que
+2:09
+vamos a ver. O sea, que ese tercero puede ser un cliente o puede ser un
+2:14
+proveedor de nuestro cliente. Ah, ya.
+2:18
+Y y ellos cumplen, se manejan base de datos en Excel o
+2:23
+tienen una base de datos en SQL o cómo manejan nuestra base de datos. Ahorita
+2:27
+la eh eso eh yo me imagino que eso baja en
+2:34
+archivo plano. Eh pero ya
+2:39
+la sonda grava esa el repositorio está en SharePoint,
+2:44
+pero ahorita vemos las bases de datos. Ahora ya nos entrega ahorita más tarde
+2:50
+al Pero entonces ustedes eh le exigen
+2:54
+digamos al cliente que cumpla como ciertos requisitos de cómo mandar la
+2:58
+información de los archivos. Un ejemplo, nombre en un form
+3:03
+ahí puede venir un papel foto, una foto. Eso es el cliente y eso puede ser una
+3:09
+tienda. Sí, sí. Okay.
+3:12
+Okay. Entonces, ah, generalmente es una cámara de
+3:14
+comercio, generalmente es un r generalmente un formato de
+3:16
+administración. Todos son distintos, pero tienen la misma información, pero
+3:20
+el format cambia y certificaciones, que otros documentos bien mandan ahí.
+3:26
+Estados financieros, estados financieros, que eso sí los
+3:28
+necesitamos, certificaciones, a veces mandan, digamos, como
+3:33
+constancias de cómo
+3:38
+tienen implementado, nos mandan escanear la cédula del representante legal,
+3:44
+eh referencias,
+3:46
+referencias comerciales, o sea, hay información estructurada,
+3:52
+toda la que quieras. Okay, listo. Entonces yo
+3:59
+y ahora lo que yo hago pues es llevarlos a la carpeta del cliente, ¿no? Vamos a
+4:05
+suponer que este cliente es como estas son las carpetas de nuestros clientes
+4:13
+que están en el sharepoint. Sí. Entonces, yo me voy a ir a Comolsa,
+4:17
+le voy a decir que estamos en asistencia debida diligencia y que es un proveedor,
+4:24
+¿cierto? Y lo coloco en la carpeta que me corresponde que es 2026.
+4:30
+Entonces, le voy a colocar prueba transportes,
+4:37
+transportes, transportes
+4:43
+EPW. Listo. Entonces, esos documentos como
+4:48
+deben de quedar guardados, yo los copio acá, los saco, los extraigo de esta
+4:54
+carpeta, doy extraer todo
+5:01
+en mi cliente. Gril, asistencia, diligencia,
+5:07
+proveedores y
+5:12
+escucha, meó. ¿Dónde está mi carpetico? Disculpe, Natal, cada cuánto puede hacer
+5:22
+usted eso en el día, en la semana deciar
+5:34
+diarias, pero hay temporadas
+5:40
+donde esa cifra se puede cuando hay una cosa para no complicar, eso llaman
+5:45
+actualizaciones de proveedores para más que queden Eh, la categoría deizado o
+5:52
+ahí se nos tienen oleadas donde podría en la época, tú ya sabes, en la época
+5:59
+julio se podían duplicar.
+6:01
+Sí, sí. O sea, podían llegar 30 40 diarias.
+6:05
+Diarias. ¿Dónde tienes que hacer todo eso,
+6:10
+Manuel? M esto un tiempo para que vean colocando
+6:14
+ahí como en las notas ustedes. Es es un tiempo frío.
+6:16
+Esto este tiempo ehista y Natal me corrige.
+6:23
+Que me dio Pipe puede tomar más o menos si es algo muy breve 15 minutos si es
+6:29
+algo mucho más complejo. 25 minutos media hora
+6:33
+por cada uno en esta primera fase que es ya le va a decir hasta dónde acaba la
+6:38
+fase a el mismo que se llama la fase listas. esa fruta que acabaste de hacer
+6:42
+ahí que va por errores o demás es porque
+6:45
+identificas la relación entre esos documentos y el cliente.
+6:50
+Sí. O sea, por cada cliente tenemos pues colaboradores, proveedores, clientes.
+6:58
+Entonces, al cuando identificamos la contraparte, entonces vamos a la carpeta
+7:02
+de esa contraparte y guardamos los documentos
+7:05
+en el año que corresponde de esa contraparte.
+7:12
+Entonces, la fase que estamos haciendo, que se olvide decirlo como dice Harold,
+7:17
+fase A, pero es la es la parte donde vamos a sacar la lista restrictiva. Sí,
+7:23
+por eso es que estoy verificando los documentos. Entonces, bueno, resulta que
+7:27
+aquí al ya tener los documentos, yo me voy a traer la lista que necesito de
+7:32
+este cliente para sacar los terceros, ¿cierto? Entonces, yo me voy acá, yo
+7:38
+tengo mi carpetica. ¿Por qué? Eh, sí, tenemos las listas restrictivas
+7:44
+de todos los clientes, ¿cierto? Nos vamos a cada vía diligencia, listas de
+7:49
+varias razones sociales y resulta que esa lista es de bolsa.
+7:54
+Entonces, yo copio esta lista acá en la carpeta, que es en la lista que voy a
+7:59
+trabajar. Y esa sí es un Excel para todos.
+8:02
+Ajá. Es es un Excel de lista restrictiva que utilizamos pues para cada uno de los
+8:07
+clientes. Está con el nombre y el nick de esa contraparte. Lo único que cambia
+8:12
+sería que el nombre o no es un estándar. Ajá. Lo único que cambia por cliente
+8:17
+pues sería el nombre y el nick. Entonces yo aquí coloco pues la fecha,
+8:23
+¿cierto? Ay, que no no utilizamos el 10 04.
+8:32
+El nombre ya va a ser
+8:34
+todo es manual. Todo esto es manual
+8:36
+y no hay un log, fij. O sea, no hay. Ajá.
+8:45
+Lo voy a alzar. Exacto.
+8:49
+Entonces, yo acá voy a ir extrayendo los terceros.
+8:56
+Los terceros, ¿qué son? Eh, digamos, hm pueden ser
+9:03
+los terceros vienen siendo que los representantes legales, la razón social.
+9:09
+Ajá. Los que son los que aparecen como controlantes en la Cámara de Comercio
+9:15
+del cliente de ustedes, ¿no? del
+9:19
+que se está el cliente del de la contraparte del cliente
+9:26
+contraparte contraparte
+9:34
+eh eh miembros de junta directiva si alcanzamos a tener en un documento una
+9:37
+certificación de beneficiarios opiniones, es decir, quiénes son los
+9:41
+dueños son dueños, eh si los dueños son personas y pues
+9:47
+también también lo relacionamos,
+9:51
+también metemos eso ahí. Lo que digamos que para llegar a la
+9:53
+lista es me toca leer esa Cámara de Comercio,
+9:57
+toca si mandan 20 papeles, 20,
+9:59
+o sea, de todos los papeles comenzar a ver dónde hay un un tercero,
+10:03
+en algunos instrumentos y eso se relaciona en la lista.
+10:07
+Entonces, lo que en lo que tenemos que tener es un
+10:11
+cuidado, este proceso se llama debida diligencia,
+10:14
+que Ajá. que técnicamente debía ser debido cuidado. Entonces, el primer
+10:19
+debido cuidado que tenemos es que no se nos vaya a pasar alguien importante y
+10:25
+ese alguien puede ser una persona natural o jurídica del cual necesitamos
+10:30
+verificar si tiene alguna coincidencia en unas fuentes. Ya lo vamos a ver, eh,
+10:36
+con delitos asociados al activos, a la corrupción, a la financiación.
+10:40
+Ah, esa la importancia de llegar al fondo de de la contraparte. Exacto. Por
+10:44
+eso es que tenemos que tener un debido cuidado porque si por allá se nos pasa
+10:47
+un socio por acá y es decir esta
+10:53
+fatal, o sea, la of metieron a supuestamente a Petro.
+10:56
+Ahí está. Tengo una supuestamente
+11:01
+sáqueme apagar el computador. No le dura nada la
+11:03
+la batería. La batería
+11:05
+no hay conexión. Allá un toma también hay uno.
+11:09
+Ah, bueno, yo creo porque el cargador es la
+11:22
+Ah, tenemos extensión. Gracias a Dios que por qué habíamos pensado acá,
+11:45
+porque igual ahí no lo podemos. Ahora los
+12:08
+Bueno, entonces ya entendimos por qué pues se
+12:12
+revisan todos los documentos, porque en todos los documentos debemos de revisar
+12:16
+si existen terceros y relacionarlos en la lista. está restrictiva, que luego es
+12:22
+lo que vamos a hagamos un ejercicio con un documento.
+12:25
+Okay. ¿Qué harías hoy?
+12:28
+Por acá voy a buscar lo primero que yo hago es buscar la cámara de comercio,
+12:31
+¿cierto? Entonces, yo aquí miraría pues cuál va a
+12:37
+ser la razón social que yo voy a revisar,
+12:40
+que es transportes, que esa también obviamente es la
+12:44
+principal que va a pasar por listas. Entonces, esto es un nich.
+12:52
+Voy y busco este link, perdón, este nick con su dígito de verificación.
+13:01
+Sí, en la lista sí incluimos el dígito de
+13:04
+verificación. Sí, luego yo voy que la matrícula
+13:08
+ubicación. En esto pues casi casi nunca son datos de terceros. Vemos la
+13:14
+Constitución, reformas, sigue siendo algo
+13:21
+término duración. A ver, objeto, yo me voy por acá
+13:26
+abajito. Representante legal. Aquí veo que no hay terceros, que estás como una
+13:31
+información sola. Por acá abajito están representantes
+13:37
+legales, ¿cierto? Entonces yo me llevo el cargo
+13:42
+que es el gerente. Esto es la lo manual que se hace.
+13:47
+Eso es lo que dijo que se mora normal 15 20 minutos.
+13:52
+Cuando es sencilla, cuando es cuando más complejo.
+13:59
+Entonces yo me voy trayendo pues a todos los que yo encuentre, ¿cierto? Como
+14:03
+terceros. A veces los documentos no están así para
+14:14
+uno copiar y pegar. A veces los documentos están en modo de que
+14:18
+solamente los puedes leer. Ajá. ¿Cómo haces?
+14:22
+Escaneado. Nos toca escribir. Escribve
+14:25
+más complejo. Okay. Junta directiva. Mira, estos son
+14:32
+los de junta directiva. Entonces, Roberto Mauricio Borjas.
+14:37
+Mantilla 389. Este ya. Roberto Mauricio ya está. Julián
+14:43
+Guillermo Forero ya está.
+14:48
+Luz Astrid Valero. Aved se pueden llegar a cometer errores así
+14:55
+mucho Manuel Mant. Pues la idea es que no se presentan.
+15:00
+Pero 100%
+15:07
+es manual para entonces
+15:10
+no ustedes son más
+15:16
+nosotras solemos ser como más cuidadosas, ¿no? Pero pues no eh hay
+15:21
+analistas hombres también. Sí, lo pregunta de
+15:26
+Ch 52. Bueno, aquí tenemos también al revisor fiscal
+15:31
+50. Entonces, mira cuántos terceros van.
+15:40
+Ha sucedido eso esa competencia de verdad cualquier
+15:49
+mujer porque suplente menos propas para fraude y eso ya ha
+15:56
+cambiado mucho con este tema de la igualdad
+16:03
+contra Milena Pacheco García si hay igualdad
+16:07
+sí o sea la que no puedo, digamos, copiar el nombre completo, sino que toca
+16:12
+de a poquitos cuando no está en un solo renglón.
+16:17
+Reformas y estatutos. Por acá ya no vemos nada.
+16:27
+Mira que esa Cámara de Comercio tiene 10 páginas.
+16:30
+Proceso de reorganización empresarial.
+16:34
+Sí, sobre todo que hay hay información muy
+16:38
+relevante al final muy relevante sobre todo si la sociedad
+16:43
+está bajo control de la Esa también es una de las listas
+16:52
+restrictivas que hay que revisar de la SA OFA SA
+16:56
+eh todo lo que está bajo control de la SA aparece en fiscalía,
+17:02
+pero aquí yo veo o algo, o sea, son 10 páginas.
+17:07
+Vengamos la actualización porque está acá
+17:10
+y si una empresa de 10 un hospital cámara puede ser un libro puede ser
+17:16
+un libro. Ah,
+17:17
+sí, porque al final eso es una escritura pública y tiene que tener todo
+17:20
+una empresa grande con cuificaciones y cualquier modificación tiene que estar
+17:30
+ahí. Listo. Bueno, ya la Cámara de Comercio.
+17:36
+A ver, eso es un compromiso del programa de transparencia. Esto pues uno como que
+17:41
+lo mira, pero sigamos la persona que firmó, yo ya la tengo acá.
+17:47
+Ya no miro nada más esto. Estos documentos yo no los cierro porque
+17:53
+cuando pasemos a la segunda fase yo los voy a necesitar.
+17:57
+Entonces, se utilizan primera parte. ¿Qué es lo que hace el analista de
+18:01
+listas? Extracción de terceros relacionados.
+18:04
+Pero lo que nos dice Natal es que hay una segunda parte, digamos, la P que lo
+18:09
+hace una analista hoy en día, que ya es la generación de el certificado va a
+18:16
+volver a esos documentos, a todos, pero con otro objetivo.
+18:22
+Aquí el tema es extraer la información para poder consultar en listas.
+18:26
+Ajá. Para la gran mayoría de las compañías, así eh la diligencia se basa
+18:31
+solamente en esta fase A, o sea, fase A, extracción, terceros
+18:36
+relacionados para su verificación de listas
+18:38
+restrictivas y y pase tiene algún nombre así
+18:42
+es le llamamos ya debida diligencia que hace el proceso
+18:45
+intensificado. Sí.
+18:48
+Bueno, pero lo que les decía, así como a nivel
+18:50
+de cultura, es que muchas empresas le llaman de inteligencia solamente a esto
+18:53
+que para nosotros es la capacidad. Aquí vemos que esto que es un comunicado
+19:01
+de comolsa también lo tengo que leer porque tengo que saber qué documento es.
+19:07
+Lineamientos, agradecimientos, transportes de carga, manufactura.
+19:12
+Eso es un documento de ellos como control internet.
+19:18
+Sí, sí. Como es un proveedor, mínimo
+19:23
+algún servicio de bueno, de carga pequeña. Esto realmente yo lo
+19:29
+descartaría, es que esto me estorba un poquito acá. Yo lo descartaría porque en
+19:33
+mi otro proceso no lo voy a utilizar. El root también lo miramos porque aquí a
+19:39
+veces vemos lo que nos decía Harold de los de los beneficiarios finales,
+19:43
+¿cierto? Entonces yo verifico que sea el mismo NIP que coincida,
+19:51
+que tenga las páginas que son. Eso sucede que es diferentes veces y eso
+19:58
+ya es una que nos la parte. Todo lo que ustedes consideran que debe de ser para
+20:03
+nosotros, nosotros dudamos de todo. Claro,
+20:07
+porque para eso nos pago que, por ejemplo, acá el representante
+20:11
+legal de este certificado, yo ya lo tengo acá, entonces no lo voy a
+20:15
+relacionar. Muchas veces aparece una persona acá
+20:19
+y por acá abajo en socios o personas que estén asociadas a la empresa no salen.
+20:26
+Entonces yo lo relaciono en mi lista sin ningún número,
+20:30
+pero verifico ese nombre a ver qué me puede salir. Listo. Entonces yo voy
+20:36
+mirando. Aquí llegué a la página de representantes.
+20:40
+Roberto Mauricio Borras Mantinya. Ya lo tengo, verifico el número de cédula que
+20:46
+sea el mismo. Eso ya uno lo hace pues como rápido porque va cogiendo como
+20:51
+agilidad, ¿no? Representante legal suplente dice que es Julián Guillermo
+20:56
+Forero Agudelo. Nunca damos por hecho de que como ya tengo el mismo nombre,
+21:02
+entonces no verifico la cédula. Nunca lo podemos hacer porque muchas veces hay
+21:06
+hijos que tienen hasta el mismo nombre y es diferente número de
+21:11
+cédula de cédula.
+21:14
+Sí, 309 les da.
+21:18
+Es mi caso. Ah, imagínate.
+21:21
+Entonces, bueno, revisor fiscal. A veces en la Cámara de Comercio nos aparece un
+21:25
+revisor fiscal como principal y a veces vamos a mirar el root y es diferente.
+21:30
+Y cuando, disculpe, cuando aparece diferente aquí lo especificas,
+21:35
+¿no? Entonces, ¿qué se hace?
+21:37
+Lo coloco porque igual me va a pasar por listas restrictivas. Igual lo tengo que
+21:41
+verificar y especifico que el que digamos sigue siendo un revisor fiscal.
+21:47
+¿Sí? Entonces, por ejemplo, aquí dice que es
+21:50
+el mismo Elías Torres, Elías Alberto, imagínate ahí tiene un
+21:55
+segundo apellido, B, perdón, un segundo nombre. Y la
+21:59
+cédula 192 95807 192 95 807. Entonces, yo qué hago? Le
+22:06
+voy a agregar este nombre, este segundo nombre para que me quede el nombre de la
+22:11
+persona porque listo. Podría aparecer como
+22:12
+Alberto Torres como Exacto.
+22:16
+Ordenar una alerta. Ajá.
+22:20
+Exactamente. Por acá dice Sandra Milena Pacheco García.
+22:26
+Está completa. Y por acá tenemos al contador, que ese
+22:31
+sí no lo tenemos allá. Entonces, me llevo mi cédula. José Joaquín, no sé si
+22:36
+me gusta es como escribirlo porque José te queda con todos los espacios que
+22:43
+sueles usar José Joaquín
+22:48
+Ospina Rondy quear
+22:56
+por cada documento. Contador
+23:00
+listo entonces ya verifico. Ah, bueno, el ROU tenía cuatro páginas. Verifico
+23:05
+que si tiene las cuatro páginas que coincide, ¿cierto?
+23:11
+Y ya paso al certificado bancario. Veo que si
+23:15
+es de la contraparte que estamos revisando.
+23:19
+Mm. Ahora viene el formulario. Mira que en
+23:23
+el root yo no identifiqué beneficiarios finales. Muchas veces en este formato de
+23:28
+vinculación que está así en modo impresión, perdón, está escaneado e ahí
+23:36
+me registran beneficiarios finales. Entonces yo voy a mirar, ¿no? Julián
+23:41
+Guillermo Forero Agudelo 137, pues ya la persona que tenemos allá,
+23:47
+persona jurídica transporte salincide. Hm.
+23:55
+Por acá dice que los beneficiarios finales son Mauricio Borras
+24:05
+y que el número de cédula 79 600 389. Bueno, entonces si esa
+24:12
+persona ya la tengo. 91 489 137.
+24:19
+Entonces ya según pues los beneficiarios finales son estas dos personas.
+24:25
+Ya abajo a ver qué más aparece. Veo que el representante legal es el que
+24:30
+firma el documento y ya poquito.
+24:35
+¿Quiénes sería? Ah, contactos, sí, contactos, referencias comerciales,
+24:41
+que esos pues no entran entre los terceros que nosotros relacionamos en la
+24:45
+lista. Bueno, aquí hay un certificado.
+24:49
+Este certificado es como una referencia comercial, tiene relación comercial con
+24:53
+nuestra empresa. Ta ta ta. Esto realmente no lo no lo verificamos
+24:57
+nosotros. Bueno, cuando yo ya tengo esto así,
+25:02
+entonces yo, ¿qué hago? Nosotros todo lo que le le presentamos al cliente, pues
+25:08
+que sea que se vea bien, ¿no? Entonces yo lo convierto mayúsculas todo
+25:16
+para ir trabajando como más organizadamente
+25:20
+el proceso. Sí, que todo sea se presente en
+25:25
+mayúscula. Sí, la idea es que siempre las listas
+25:29
+vayan de esa manera. Y aquí le elimino los espacios.
+25:36
+Listo. Entonces, cuando ya tengo esto así organizado, me voy a inspector.
+25:42
+Dame un segundo. Vuelve al ex. Yo dejo como una aclaración para que
+25:48
+ustedes como puedan. Entonces, dentro de,
+25:54
+o sea, este proceso de eligencia son varias fases ahí en ese Excel terminamos
+25:59
+la fase de extracción de terceros relacionados. Ese es el primer reto. Es
+26:04
+decir, yo quiero ir paso a paso porque son muchas cosas, ya van a ver que
+26:11
+apenas esto arrancó, pero el primer reto es llegar a este archivo que estamos
+26:18
+viendo ahí, que es una lista de terceros relacionados que partieron de eh pues
+26:24
+todos los documentos que nos enviaron de la contraparte. Ese es el primer reto.
+26:28
+Sí, la fase esa es la fase ahí. No ha terminado, pero donde yo logre
+26:34
+rápidamente dar meterle candela a este pedacito,
+26:38
+eso ya es una ganancia alta. Sí, ahí ya vamos a continuar para
+26:43
+terminar la fase A. Entonces, bueno,
+26:49
+entonces ahorita para continuar con la fase A, vamos a inspector.
+26:54
+Es un proor externo que nos
+26:57
+es el que tenemos hoy, mañana puede ser cualquier otro.
+27:01
+Okay. Entonces, aquí yo consulto. Nosotros, ¿por qué no consultamos
+27:06
+masivamente, que era de pronto lo que tenías en mente? Porque resulta que
+27:10
+cuando consultamos masivamente no consulta en rama judicial y tampoco
+27:14
+consulta en la procuraduría. Entonces por eso lo hacemos uno a uno.
+27:19
+Es ese inspector que
+27:26
+es nacional ustedes pagan, digamos una relación con
+27:32
+ellos no tienen consultas. Exacto. Si nosotros tenemos un plan ilimitado
+27:39
+con ellos y yo sé que sí que ellos se conectan en
+27:48
+empresas muy grandes han conectado con diferentes GRPs.
+27:52
+Ellos lo que hacen es ir a investigar a todas las instituciones legales que
+27:56
+hacen el control. El trabajo de ellos es tener una cantidad de desde las,
+28:00
+digamos, desde las mínimas que son las que pide la norma una cantidad extra
+28:06
+para hacer mucho más complexo la verificación
+28:08
+porque la hoja la OFA es internacional y es la única.
+28:14
+¿Qué significa? Cualquier persona que nos quede en la
+28:20
+no tenemos permiso para hacer trabajos con
+28:26
+la única. inspector de también puede ir a investigar allá a
+28:30
+Sí, sí, sí. Es la más básica que tiene. Ah, la más básica,
+28:33
+sí. No, eso es una cosa lo que hacen. De hecho, de todos los proveedores que
+28:40
+en el mercado es de para mí un puntero de mercado.
+28:46
+¿Por qué usted que pueden cambiar de un momento a otro de de proveedor?
+28:50
+Porque es que con la vida todo el mundo está avanzando en todo.
+28:53
+Ah, ya. Y es un tema de coste.
+28:56
+Tengo razón. Ya digamos en la mano un segundo un plan de continencia.
+29:03
+¿Por qué plan de continencia? Se puede caer el servicio un momento
+29:06
+ah bueno, acá sí, eso también ha pasado también por
+29:09
+cantidad de consultas. Claro, porque es que ellos tienen casi
+29:12
+todo el sector bancar de Colombia, o sea, por ahí pasan. Son millones de
+29:17
+los millones de los millones de datos. ¿Cuál otro ha usado que es relativamente
+29:21
+buena o parecida a esta? mucho, que pero ahorita hay uno muy bueno que llama eh
+29:26
+eh de una empresa que llama Atnos, no me acuerdo el nombre comercial, una empresa
+29:29
+que se llama ATNOS de un tocayo que queremos avanzar y hay unos que ya
+29:34
+también hacen mucha publicidad nivel de publicidad datos y datos.com son muy
+29:41
+fuertes en la parte de marketing, pero en el resultado
+29:47
+lo tenemos como en fuertes inspectores de datos.
+29:53
+De resto hoy en día o A n o s
+30:00
+es un muy buen proveedor. Calenius.
+30:14
+Listo. Listo. Entonces, bueno, aquí vamos a
+30:19
+iniciar a revisar, a verificar cada tercero
+30:23
+individual. Esta verificación la hacemos sin dígito de verificación. Ahí
+30:27
+solo con el número de documento. Con el número de documento, pero por acá
+30:31
+en la Procuraduría sí nos pide el dígito de verificación,
+30:34
+entonces por eso lo dejamos en la lista, ¿cierto? Entonces, por acá señalamos que
+30:39
+me lo busque en la procuraduría, que es una razón social. Entonces, acá coloco
+30:44
+el dígito y acá habilitar la búsqueda en la rama judicial.
+30:50
+¿Cierto? Por acá le doy buscar
+30:57
+y aquí ya me salen unas coincidencias, ¿cierto?
+31:01
+Mira, me salen las el número de consulta, yo me lo llevo a la lista. Y
+31:06
+lo guardas también ahí. Ah, vaya,
+31:09
+va acá. Mm. Número de consulta, porque tienes que tener guardado el
+31:13
+registro de que sí lo hiciste. Claro. Eh, como la lista se le envía a
+31:17
+nuestro cliente, que fue la verificación que nosotros hicimos, e, pues queda como
+31:23
+registro de que ese fue nuestro número de consulta y cuando nosotros
+31:27
+necesitemos revisar qué fueron las coincidencias que nos salieron en este
+31:30
+momento, necesitamos ese número de consulta.
+31:33
+¿Y ese archivo no lo descargas, no? o cómo haces para corroborar más adelante
+31:38
+archivo, este archivo no se guarda. Realmente lo que nosotros hacemos aquí
+31:42
+como analistas es verificar cuáles son las coincidencias que yo le voy a
+31:46
+mostrar a mi cliente porque hay al cliente porque hay coincidencias que
+31:49
+realmente las descartamos. ¿Listo? Entonces yo lo puedo descargar.
+31:56
+Descargo el reporte de inspector. Como me salieron coincidencias, yo descargo
+32:00
+el reporte de inspector. ¿Cierto? Entonces
+32:05
+voy a mirar acá. Acá dice que es una empresa en proceso de de reorganización
+32:12
+en ejecución. Acá dice que año de apertura 2023. Por acá hay otra que dice
+32:20
+2024, empresa en estado de reorganización y concordato.
+32:24
+Bueno, entonces yo en este caso colocaría esta que es como la más
+32:29
+actualizada. Ajá. Entonces, la voy a voy a cortar esta
+32:35
+imagen, me la voy a llevar a la lista.
+32:42
+Entonces, aquí voy a colocar la empresa. De algunas coincidencias nosotros ya
+32:51
+tenemos como un como unas notas porque hay coinci
+32:57
+eso dependiendo de la coinci que yo me
+33:01
+acuerde de una empresa que esté en reorganización en concordato. No, no
+33:05
+creo que tenemos como un ejemplito porque igual lo que vamos a colocar aquí
+33:09
+es muy básico, ¿no? La empresa transportesa identificada
+33:14
+identificada con NIS,
+33:18
+número tal eh eh se encuentra
+33:25
+relacionada en listas
+33:30
+e listas
+33:34
+restrictivas, no, perdón, se encuentra relacionada en listas asociadas
+33:40
+a Colombia
+33:44
+en sociedades sociedades que están
+33:51
+o estuvieron en reorganización,
+33:58
+reorganización y validación jurídica. Jurífica.
+34:06
+Eh, eso es como para que quede como la información ahí, la trazabilidad.
+34:11
+Entonces decimos esta coincidencia se deja indicada
+34:16
+por trazabilidad dentro del presente análisis
+34:24
+que sí existen y tiene y tiene
+34:26
+y de hecho no es una coincidencia directamente asociado a la
+34:32
+tíos, pero si es muy relevante para nuestros clientes porque una empresa en
+34:36
+la organización si por siendo en darle crédito
+34:42
+en organizaciones cuando me dicen algo puede pasar. Entonces, eh ya es por el
+34:49
+tipo de servicio que prestamos nosotros en particular contra el risot damos toda
+34:54
+esta información normalmente no la damos, pero es que nosotros sabemos de
+34:58
+que indirectamente empezamos a gestionar otros riesgos. Esto es un riesgo
+35:02
+financiero tenazil y y eso se gestiona en la fase B
+35:20
+certificado. Okay.
+35:23
+Acá esto se va a volver ya es un soporte para la parte B. Bueno,
+35:29
+y de hecho yo creo que hoy atendamos la parte A porque
+35:36
+ya mostrarles el resto, o sea, este pedazo ya es bastante robusto,
+35:40
+¿no les parece? Sí, en la cabeza ya tengo una cantidad
+35:43
+de cosas. Claro. Y si les muestro la B, pues si les exploque la cabeza como
+35:48
+Entonces este pedazo es muy complejo. Bueno,
+35:54
+y crítico para nosotros es la base de todo un punto crítico.
+36:02
+Es como algo así que colocamos cuando pues queremos que mejore el texto,
+36:05
+entonces vamos a echar GPT, mejorar como la escritura de este texto,
+36:11
+¿no? Ya. Ajá.
+36:16
+Bueno, esa que hiciste la hiciste como en colaudía, esta primer consulta,
+36:20
+¿no? Esta primer consulta o esa primer consulta la hace en todo.
+36:23
+En todo, sí. O sea, solo con meter el el dato del documento, él va inspector va
+36:28
+ir buscando todo racios de cuentos
+36:33
+a la vez en una sola. 20 son 100.
+36:38
+Te digo que esto es un motor que lleva esto es un motor que lleva en desarrollo
+36:44
+por ahí 20 años ya. Claramente. Entonces eso son los monstruos
+36:51
+y más que todo aquí el sector más difícil de todo el mercado financierm.
+36:59
+Listo. Entonces yo ahí sigo mirando, por ejemplo, empresas de transporte
+37:03
+habilitadas por el Ministerio de Transporte. Pues si sabemos que es una
+37:06
+empresa de transporte debe estar habilitada por el Ministerio. Eso lo
+37:10
+descartamos. El certificado de business aliance
+37:15
+tampoco lo colocamos porque es un certificado de ellos como empresa.
+37:18
+O sea, que disculpa, ¿qué llama qué llama la atención del analista? Decir,
+37:22
+uy, esto es muy importante llevármelo allá.
+37:25
+Cuando esa coincia, como lo decía Harold, un riesgo financiero, un riesgo
+37:30
+de lado de activos. Cuando esas coincidencias representan eso, nosotros
+37:34
+sí como que, bueno, vamos a colocarla en la lista.
+37:39
+Entonces, ya viene mucho como el criterio ya desarrollado en los
+37:42
+analistas, un criterio que se refuerza
+37:46
+permanentemente con la práctica, con la prevención, con con todo eso.
+37:52
+Listo. Aquí yo veo que, por ejemplo, mira que sí me lo buscó en la
+37:55
+Procuraduría, que es una empresa que no presenta eh no presenta antecedentes y
+38:01
+por aquí veo que hay un juzgado que no está disponible, Montería, pero pues no
+38:06
+podemos hacer nada ahí. no tiene coincidencias en la rama judicial.
+38:10
+Entonces sigo, ¿cierto? Entonces sigo con el otro
+38:16
+con el otro tercero que se
+38:22
+por acá ya digo que es una cédula y que me lo busque y así hago con cada
+38:29
+uno hasta que termine mi mi lista y ahí porque son poquitos terceros. Mira esta
+38:35
+persona no le salió nada. Cuando digamos no me lo busca en la
+38:41
+procuraduría por medio de inspector, yo qué tengo que hacer? Irlo a buscar
+38:46
+en la página oficial. Hm. La página web. Pero mira, aquí tenemos ocho personas, a
+38:58
+veces pueden ser 25, 24 personas o hasta más, porque a veces, digamos, revisamos
+39:04
+e empresas que son empresas sin ánimo de lucro, la SESAL, entonces los órganos o
+39:11
+los miembros de administración de ellos todos se revisan porque esas no tienen
+39:15
+beneficiarios finales. Entonces nos pueden aparecer muchas personas para
+39:20
+para revisar y en esas hemos encontrado personas como con antecedentes algo
+39:26
+maluquitos. Entonces, hay que reportarlos,
+39:32
+por trazabilidad. Sí, uno todo el día se la puede pasar en
+39:59
+digamos que si si entonces yo documentos me que tenía una relación con
+40:05
+Pepito Pérez eh ONG y Pepito Pérez ONG entonces tiene también su junta
+40:10
+directiva y tiene sus propias concil. Entonces, habría que consultarle eh
+40:19
+también en respecto a cada uno de esas personas. Por ejemplo, si es una
+40:23
+sociedad, esta empresa tiene sociedad el 50% es una persona natural y el otro 50%
+40:31
+una persona jurídica. A esa persona ahorita habían que consultarle todo esto
+40:34
+por los documentos que nos permitieron
+40:36
+llegar al beneficiario final. Sí. Sí, les permitieron
+40:41
+la gran mayoría de veces es como difícil beneficios en Colombia todavía hay mucha
+40:47
+restricción, pero entonces de igual manera se lo
+40:50
+solicitamos al cliente y no le damos un certificado de tres porque nosotros lo a
+40:55
+lo que debemos llegar es a conocer esos beneficiarios finales. Entonces le
+40:59
+solicitamos a la al cliente, bueno, a la contraparte
+41:03
+de nuestro cliente que nos envíe la información. Si no envía la información,
+41:07
+entonces se le hace firmar como un certificado de que sus beneficiarios
+41:11
+finales no están en ningún proceso. Pues creemos en la palabra, pero quedamos
+41:17
+nosotros con papel. Claro.
+41:19
+En fe. Conf.
+41:22
+Lo vinculé, señores, eh organismos de control. Él me está diciendo acá en ese
+41:27
+papel que todos sus beneficiarios finales están bien. Hasta ahí podemos
+41:32
+llegar porque eso no podemos llegar más. Sí. No solamente judicial tampoco, eso
+41:37
+se va a hacer data. Entonces, mira, yo por aquí ya acabé en
+41:42
+inspector, pero entonces ahorita voy a ir al boletín de
+41:48
+al boletín de deudores morosos, que también es una búsqueda que nosotros
+41:52
+hacemos de pero no está incluida en inspectos.
+41:57
+Exacto. No está incluida en inspectos. Por ahí solamente que cruzamos la razón
+42:03
+social. La razón social, solo la razón.
+42:06
+Ahí solamente vemos que el cliente nuestra, a ver, que las contrapartes de
+42:11
+nuestros clientes, lo que son clientes y proveedores, no estén relacionados como
+42:19
+la base alimenta permanentemente empresas que ha
+42:25
+detectado que son fachada. Mm. Este, y a eso sí tiene. Ah, sí, tiene acceso
+42:31
+cualquier colombiano. Cualquier colombiano. Eris Eris Conta.
+42:36
+Sí, eris.conia.com. Por acá veo que él sí está relacionado
+42:40
+como como Dudor Moroso. Ah, bueno, no solo prodo
+42:47
+problemas con la Entonces esto también lo llevo a mí.
+42:52
+y hace parte del juego lo que decías ahora, pues es un riesgo financiero,
+42:58
+moroso. Ya cada empresa, dependiendo de su apetito de riesgo dirá menos
+43:06
+dirá qué hago con o de acuerdo a la relación que necesito
+43:09
+establecer con eso a comprar la materialidad de la
+43:12
+operación. Ah, es algo leve. Entonces aquí como hablábamos ahorita
+43:19
+que teníamos como unas notas ahí estándar
+43:22
+estándar. Bueno, a veces cada analista a veces noa
+43:26
+notas, sino que las tiene en su propio Word,
+43:30
+como tipo de observación. Ajá. Entonces, yo aquí busco como es una
+43:35
+coinciencia que sale mucho, la verdad, entonces por aquí
+43:41
+voy a colocar lo lo que siempre se coloca, que la empresa tal está
+43:45
+registrada en el boletín de deudores morosos.
+44:01
+Está registrado en el boletín de doctores morosos
+44:05
+ta y que el dueño deba analizarlo.
+44:13
+Bueno, siempre verifiquemos que todo está bien. Entonces, en este momento ya
+44:16
+hemos acabado como la primera fase que es completar nuestra verificación de
+44:21
+lista, ¿cierto? Entonces esta lista nosotros la
+44:25
+guardamos lista y el nombre del cliente lista
+44:33
+guioncito y el nombre del cliente y la guardamos tanto en Excel como en PDF.
+44:39
+¿Por qué seguimos dejando el Excel? Porque a veces, digamos, cuando no
+44:44
+tenemos todos los todos los beneficiarios finales,
+44:49
+lo solicitamos y debemos venir a a juntarlos en la lista con los que ya
+44:54
+habíamos verificado. Y
+44:58
+ese formato se le envía al cliente o se guarda el
+45:04
+repositorio que tiene acceso. Esta lista a la mayoría de los clientes
+45:10
+se les envía, pero sí tenemos clientes como Almacenes C, Open Intelligence, que
+45:15
+ellos sí manejan como su propio repositorio donde colocamos los
+45:18
+documentos. Sí, nosotros
+45:26
+hablando del repositorio donde va a quedar toda la información. Ah, entonces
+45:30
+eh la gran mayoría hoy en un porcentaje mayor repositario lo tenemos nosotros en
+45:36
+el SharePoint, pero ya tenemos unos clientes y hasta
+45:39
+que ya estamos migrando los nuevos, los que ya no posibles, pero lo nuevo le
+45:45
+estamos diciendo, ¿no? La información la manejamos es en su checkpoint
+45:52
+como sus bases de datos ahí guardadas. Bueno, entonces ya terminamos la lista
+46:00
+y hasta ahí. Ah, bueno, guard ya la guardaste en la carpeta.
+46:05
+Listo. Hasta ahí acabaría la fase que hace el analista de lista.
+46:11
+Fase A. Fase A.
+46:14
+Listo. Ahorita entonces no vamos a dejar fase A.
+46:22
+motivada. Bueno, acabamos la fase A, continuaremos
+46:27
+con la fase B. Capítulo. Saludes. Den like,
+46:33
+Chao. Chao. Suscríbanse. Está emocionada. Emocionada

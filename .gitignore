@@ -1,0 +1,33 @@
+# ── Secretos y configuración local ────────────────────────────────────────────
+.env
+.env.local
+*.env.local
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ── Datos y outputs (runtime, no van al repo) ────────────────────────────────
+data/uploads/
+data/output/
+output/
+
+# ── IDE / SO ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Claude Code (config local del agente) ────────────────────────────────────
+.claude/settings.local.json
